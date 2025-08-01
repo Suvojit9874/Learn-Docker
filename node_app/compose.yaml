@@ -1,0 +1,7 @@
+services:
+
+  img:
+    build: .
+    container_name: myapp
+    ports:
+      - 5500:5500
